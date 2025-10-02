@@ -1,0 +1,78 @@
+
+
+@font-face {
+  font-family: nyt-franklin;
+  src: url(franklin-normal-600.ttf);
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-width: 480px;
+  background-color: rgb(18, 18, 19);
+  font-family: nyt-franklin;
+  color: white;
+  text-align: center;
+  
+}
+
+table {
+  font-size: 35px;
+  text-align: center;
+  border-spacing: 5px;
+}
+
+td {
+  border-radius: 3%;
+  display: inline-block;
+  line-height: 54px;
+  border: 2px solid rgb(58, 58, 60);
+  width: 58px;
+  height: 58px;
+  margin: 10px;
+}
+
+.filled {
+  border: 2px solid rgb(86, 87, 88)
+}
+
+.wrong-letter {
+  background-color: rgb(58, 58, 60);
+}
+
+.wrong-position {
+  background-color: rgb(181, 159, 59);
+  border: 2px solid rgb(181, 159, 59);
+}
+
+.right-position {
+  background-color: rgb(83, 141, 78);
+  border: 2px solid rgb(83, 141, 78);
+}
+
+.victory {
+  text-align: center;
+}
+
+button {
+  width: 150px;
+  height: 40px;
+  border: 2px solid rgb(58, 58, 60);
+  font-family: inherit;
+  font-size: 25px;
+  color: white;
+  background-color: rgb(83, 141, 78);
+  border-radius: 10px;
+}
+
+button:hover {
+  background-color: rgb(124, 207, 117);
+}
+
+h2 {
+  font-size: 30px;
+}
+
+h1 {
+  font-size: 50px;
+}
